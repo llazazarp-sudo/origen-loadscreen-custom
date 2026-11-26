@@ -1,0 +1,12 @@
+# Local/private server files must never enter this repository.
+.env
+.env.*
+*.log
+server.cfg
+permissions.cfg
+*.sql
+*.zip
+node_modules/
+__pycache__/
+.DS_Store
+Thumbs.db
